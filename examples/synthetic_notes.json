@@ -1,0 +1,19 @@
+{
+  "metadata": {
+    "description": "SYNTHETIC notes written for this repository to show the input format. They describe no real patient."
+  },
+  "results": [
+    {
+      "note_id": "synthetic-001",
+      "person_id": "synthetic-A",
+      "contact_date": "2025-01-15T00:00:00",
+      "note_text": "SYNTHETIC EXAMPLE NOTE\n\nHISTORY: 74-year-old seen in follow-up for memory complaints. Family reports repeating questions and misplacing items over the past year. Still drives locally; spouse now manages the bills.\n\nMENTAL STATUS EXAMINATION (Folstein MMSE):\nOrientation: time 4/5, place 5/5.\nRegistration: 3/3.\nAttention: WORLD backwards 5/5. Serial 7s 3/5.\nRecall: 1/3.\nLanguage: Named 2/2 objects, Repetition intact, Verbal three-step command 3/3, Reading 1/1, Writing 1/1.\nConstruction: copied intersecting pentagons correctly.\nTotal MMSE 27/30.\n\nCLINICAL DEMENTIA RATING:\nMemory 0.5, Orientation 0.5, Judgment and problem solving 0.5, Community affairs 0, Home and hobbies 0.5, Personal care 0.\nCDR global 0.5, sum of boxes 2.0.\n\nASSESSMENT: Mild cognitive impairment, amnestic type."
+    },
+    {
+      "note_id": "synthetic-002",
+      "person_id": "synthetic-B",
+      "contact_date": "2025-02-03T00:00:00",
+      "note_text": "SYNTHETIC EXAMPLE NOTE\n\nTelephone follow-up. Caregiver reports stable sleep and appetite since the last visit. No falls. Medications reviewed; no changes. Cognitive testing was not performed today and will be repeated at the next in-person visit."
+    }
+  ]
+}

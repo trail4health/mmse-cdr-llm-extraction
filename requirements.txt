@@ -1,0 +1,12 @@
+# Versions used for the paper's runs and analysis (Python 3.13)
+openai==1.98.0            # Responses API (GPT-5 mini)
+anthropic==0.116.0        # AnthropicBedrock client (Claude on Amazon Bedrock)
+boto3==1.43.43            # Bedrock Converse API (Gemma 3 27B)
+pydantic==2.11.5
+python-dotenv==1.0.1
+tqdm==4.67.1
+# analysis/evaluate.py
+numpy==2.1.3
+pandas==2.2.3
+openpyxl==3.1.5
+matplotlib==3.10.1
