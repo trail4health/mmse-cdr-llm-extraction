@@ -129,3 +129,7 @@ structure of the scoring forms. All site-specific documentation conventions
 live in the **CLINIC CONVENTIONS** section of the reviewer prompt in
 `pipeline/prompts.py`. Replace that section with your own site's conventions.
 The calculator does not need to change.
+
+## License
+
+Released under the MIT License. See [LICENSE](LICENSE).
